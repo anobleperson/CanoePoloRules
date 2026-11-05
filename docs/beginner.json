@@ -1,0 +1,730 @@
+[
+  {
+    "id": "beg-001",
+    "topic": "Teams",
+    "rule": "10.1.2",
+    "question": "How many players from one team can be on the water playing at the same time?",
+    "options": [
+      "3",
+      "4",
+      "5",
+      "8"
+    ],
+    "correctIndex": 2,
+    "explanation": "Each team has 5 players on the water at once. Everyone else waits as a substitute."
+  },
+  {
+    "id": "beg-002",
+    "topic": "Teams",
+    "rule": "10.1.1",
+    "question": "What is the biggest number of players a team can have, including the ones waiting to swap in?",
+    "options": [
+      "6",
+      "8",
+      "10",
+      "12"
+    ],
+    "correctIndex": 1,
+    "explanation": "A team can have up to 8 players. Five play at a time and the rest are substitutes."
+  },
+  {
+    "id": "beg-003",
+    "topic": "Teams",
+    "rule": "10.14.2",
+    "question": "What do we call a player who waits on the side to swap in for a team-mate?",
+    "options": [
+      "A goalie",
+      "A substitute",
+      "A referee",
+      "A captain"
+    ],
+    "correctIndex": 1,
+    "explanation": "A substitute waits in their team's substitutes area until it is their turn to swap in."
+  },
+  {
+    "id": "beg-004",
+    "topic": "Teams",
+    "rule": "8.7.1",
+    "question": "Where do substitutes wait during a game?",
+    "options": [
+      "On the centre line",
+      "Behind their own goal line",
+      "Next to the referee",
+      "In the middle of the field"
+    ],
+    "correctIndex": 1,
+    "explanation": "Substitutes wait in their own substitutes area, behind their team's goal line."
+  },
+  {
+    "id": "beg-005",
+    "topic": "Teams",
+    "rule": "10.14.3",
+    "question": "Where does a player get on or off the water when swapping with a substitute?",
+    "options": [
+      "Anywhere along the sideline",
+      "Along their own goal line",
+      "At the centre line",
+      "Along the other team's goal line"
+    ],
+    "correctIndex": 1,
+    "explanation": "Swaps happen along your own team's goal line. Swaps can be made at any time."
+  },
+  {
+    "id": "beg-006",
+    "topic": "The game",
+    "rule": "10.2.1",
+    "question": "How long is a normal canoe polo game?",
+    "options": [
+      "One half of 20 minutes",
+      "Two halves of 10 minutes",
+      "Four quarters of 15 minutes",
+      "Three periods of 5 minutes"
+    ],
+    "correctIndex": 1,
+    "explanation": "A game is two halves, each 10 minutes long."
+  },
+  {
+    "id": "beg-007",
+    "topic": "The game",
+    "rule": "10.2.2",
+    "question": "How long is the usual break between the two halves?",
+    "options": [
+      "3 minutes",
+      "10 minutes",
+      "30 seconds",
+      "20 minutes"
+    ],
+    "correctIndex": 0,
+    "explanation": "Half time is usually 3 minutes, so players can catch their breath."
+  },
+  {
+    "id": "beg-008",
+    "topic": "The game",
+    "rule": "10.17.1",
+    "question": "If the score is a draw at the end of a game that needs a winner, what happens?",
+    "options": [
+      "Both teams win",
+      "The game is played again next week",
+      "Extra time is played and the first team to score wins",
+      "The referee picks the winner"
+    ],
+    "correctIndex": 2,
+    "explanation": "Overtime is played in 5 minute periods. The first team to score a goal wins."
+  },
+  {
+    "id": "beg-009",
+    "topic": "The game",
+    "rule": "10.4.1",
+    "question": "At the start of the game, where do the players line up?",
+    "options": [
+      "On the centre line",
+      "On their own goal line",
+      "Next to the ball",
+      "In the middle of the field"
+    ],
+    "correctIndex": 1,
+    "explanation": "Both teams start still, lined up on their own goal line."
+  },
+  {
+    "id": "beg-010",
+    "topic": "The game",
+    "rule": "10.4.5",
+    "question": "How does the referee start the game?",
+    "options": [
+      "By waving a flag",
+      "By blowing the whistle and throwing the ball into the middle",
+      "By handing the ball to the captain",
+      "By shouting 'go'"
+    ],
+    "correctIndex": 1,
+    "explanation": "The referee blows the whistle and puts the ball into the middle of the field. Then both teams race for it."
+  },
+  {
+    "id": "beg-011",
+    "topic": "The game",
+    "rule": "10.4.8",
+    "question": "When the ball is thrown in to start the game, how many players from each team can go for it?",
+    "options": [
+      "One",
+      "Two",
+      "Three",
+      "All five"
+    ],
+    "correctIndex": 0,
+    "explanation": "Only one player from each team can go for the ball. Their team-mates must stay back at least 3 metres."
+  },
+  {
+    "id": "beg-014",
+    "topic": "The field",
+    "rule": "8.3.3",
+    "question": "How deep must the water be on a canoe polo field?",
+    "options": [
+      "At least 90 centimetres",
+      "At least 10 centimetres",
+      "At least 5 metres",
+      "It does not matter"
+    ],
+    "correctIndex": 0,
+    "explanation": "The water must be calm and at least 90 centimetres deep. This keeps players safe if they tip over."
+  },
+  {
+    "id": "beg-015",
+    "topic": "The field",
+    "rule": "8.4.1",
+    "question": "What are the two long edges of the field called?",
+    "options": [
+      "Goal lines",
+      "Sidelines",
+      "Centre lines",
+      "Corners"
+    ],
+    "correctIndex": 1,
+    "explanation": "The long edges are the sidelines. The short edges, where the goals are, are the goal lines."
+  },
+  {
+    "id": "beg-016",
+    "topic": "The field",
+    "rule": "8.5.1",
+    "question": "How high is the bottom of the goal above the water?",
+    "options": [
+      "Right at the water",
+      "Half a metre",
+      "Two metres",
+      "Five metres"
+    ],
+    "correctIndex": 2,
+    "explanation": "Goals hang 2 metres above the water. That's why players have to throw the ball up high to score."
+  },
+  {
+    "id": "beg-017",
+    "topic": "The field",
+    "rule": "8.5.2",
+    "question": "What is the shape of a canoe polo goal?",
+    "options": [
+      "A round hoop",
+      "A triangle",
+      "A wide, open rectangle frame with a net",
+      "A flat board"
+    ],
+    "correctIndex": 2,
+    "explanation": "The goal is a rectangle frame, 1 metre high and 1.5 metres wide, with a net behind it."
+  },
+  {
+    "id": "beg-018",
+    "topic": "Scoring",
+    "rule": "10.8.1",
+    "question": "When is a goal scored?",
+    "options": [
+      "When the ball touches the goal frame",
+      "When the whole ball goes through the goal frame",
+      "When the ball goes under the goal",
+      "When the ball is thrown at the goal"
+    ],
+    "correctIndex": 1,
+    "explanation": "A goal counts when the whole ball passes through the front of the goal frame."
+  },
+  {
+    "id": "beg-019",
+    "topic": "Scoring",
+    "rule": "10.9.3",
+    "question": "After a goal is scored, where does play restart?",
+    "options": [
+      "From the centre line",
+      "From the goal that was just scored in",
+      "From the sideline",
+      "From the referee's hand"
+    ],
+    "correctIndex": 0,
+    "explanation": "After a goal, the game restarts with a throw from the centre line."
+  },
+  {
+    "id": "beg-020",
+    "topic": "Playing the ball",
+    "rule": "10.20.2",
+    "question": "How long can a player hold the ball before they must pass or throw it?",
+    "options": [
+      "2 seconds",
+      "5 seconds",
+      "30 seconds",
+      "As long as they like"
+    ],
+    "correctIndex": 1,
+    "explanation": "A player has 5 seconds to pass or throw the ball. This keeps the game moving."
+  },
+  {
+    "id": "beg-023",
+    "topic": "Playing the ball",
+    "rule": "10.5.1",
+    "question": "The ball goes out over the sideline. Who gets the ball?",
+    "options": [
+      "The team that touched it last",
+      "The team that did not touch it last",
+      "The referee throws it up again",
+      "Whoever is closest"
+    ],
+    "correctIndex": 1,
+    "explanation": "The team that did NOT touch it last gets a throw-in from the sideline."
+  },
+  {
+    "id": "beg-024",
+    "topic": "Playing the ball",
+    "rule": "10.20.6",
+    "question": "A player is carrying the ball. Which of these are they NOT allowed to do?",
+    "options": [
+      "Paddle with two hands on the paddle",
+      "Throw the ball to a team-mate",
+      "Hold the ball in one hand",
+      "Paddle with one hand"
+    ],
+    "correctIndex": 0,
+    "explanation": "You can't paddle with both hands on the paddle while you carry the ball. You need to pass it or paddle one-handed."
+  },
+  {
+    "id": "beg-025",
+    "topic": "Playing the ball",
+    "rule": "10.11.1",
+    "question": "Two players from different teams both hold the ball for 5 seconds. What happens?",
+    "options": [
+      "The referee gives the ball to the taller player",
+      "The game restarts with a referee's ball",
+      "Both players get a card",
+      "The game is over"
+    ],
+    "correctIndex": 1,
+    "explanation": "The referee throws the ball onto the water between the two players. They both go for it again."
+  },
+  {
+    "id": "beg-026",
+    "topic": "Fair play",
+    "rule": "10.25.2",
+    "question": "Is it allowed to grab another player's kayak to pull yourself along?",
+    "options": [
+      "Yes, it's a good way to go faster",
+      "No, holding onto an opponent is not allowed",
+      "Yes, but only in the second half",
+      "Yes, but only near the goal"
+    ],
+    "correctIndex": 1,
+    "explanation": "Holding onto an opponent or their kayak to help yourself is a foul."
+  },
+  {
+    "id": "beg-027",
+    "topic": "Fair play",
+    "rule": "10.21.2",
+    "question": "You may push an opponent with one hand only when...",
+    "options": [
+      "They have the ball",
+      "They are not looking",
+      "They are near the goal",
+      "They are a substitute"
+    ],
+    "correctIndex": 0,
+    "explanation": "A one-handed push is only allowed on a player who has the ball. Pushing someone without the ball is a foul."
+  },
+  {
+    "id": "beg-028",
+    "topic": "Fair play",
+    "rule": "10.22.3",
+    "question": "Which of these is a foul?",
+    "options": [
+      "Bumping a player's kayak gently to win the ball",
+      "Hitting a player's head or body hard with your kayak",
+      "Paddling after the ball",
+      "Passing to a team-mate"
+    ],
+    "correctIndex": 1,
+    "explanation": "You can use your kayak to challenge for the ball, but you must never crash hard into a player's head or body. That's dangerous."
+  },
+  {
+    "id": "beg-029",
+    "topic": "Fair play",
+    "rule": "10.19.8",
+    "question": "What must you never do with your paddle?",
+    "options": [
+      "Throw it",
+      "Block a shot with it",
+      "Use it to paddle",
+      "Hold it in one hand"
+    ],
+    "correctIndex": 0,
+    "explanation": "Throwing a paddle is dangerous and against the rules."
+  },
+  {
+    "id": "beg-030",
+    "topic": "Fair play",
+    "rule": "10.19.3",
+    "question": "An opponent is about to grab the ball with their hand. Can you hit the ball with your paddle right next to their hand?",
+    "options": [
+      "Yes, always",
+      "No, it could hurt them, so it's a foul",
+      "Yes, but only on Tuesdays",
+      "Yes, if you say sorry"
+    ],
+    "correctIndex": 1,
+    "explanation": "If the ball is within an opponent's reach and they're going for it with their hand, you can't play it with your paddle. It's unsafe."
+  },
+  {
+    "id": "beg-031",
+    "topic": "Fair play",
+    "rule": "10.26.2",
+    "question": "An opposing player has tipped over and is trying to get upright. What should you do?",
+    "options": [
+      "Keep out of their way and let them get up",
+      "Hold them under the water",
+      "Push them away from the ball",
+      "Grab their paddle"
+    ],
+    "correctIndex": 0,
+    "explanation": "Stopping a player from getting upright is unsporting. Always let them right themselves safely."
+  },
+  {
+    "id": "beg-032",
+    "topic": "Fair play",
+    "rule": "10.24.2",
+    "question": "A player is far away from the ball. Is it fair to block their way on purpose?",
+    "options": [
+      "Yes, if you're fast",
+      "No, blocking a player who isn't near the ball is a foul",
+      "Yes, but only in a final",
+      "Yes, if the referee isn't looking"
+    ],
+    "correctIndex": 1,
+    "explanation": "You can't block a player on purpose when neither of you is near the ball."
+  },
+  {
+    "id": "beg-033",
+    "topic": "Goalkeepers",
+    "rule": "10.10.1",
+    "question": "Who is the goalkeeper in canoe polo?",
+    "options": [
+      "A player who is picked before the game and never changes",
+      "The defending player closest to the goal, who is guarding it",
+      "The referee",
+      "The player with the ball"
+    ],
+    "correctIndex": 1,
+    "explanation": "There is no fixed goalkeeper. The defender most directly under the goal, guarding it with their paddle, counts as the goalkeeper at that time."
+  },
+  {
+    "id": "beg-034",
+    "topic": "Goalkeepers",
+    "rule": "10.10.2",
+    "question": "The goalkeeper does not have the ball. Can an attacker push them out of the way?",
+    "options": [
+      "Yes, to get a shot",
+      "No, it's a foul",
+      "Yes, but only with a paddle",
+      "Yes, but only once"
+    ],
+    "correctIndex": 1,
+    "explanation": "If the goalkeeper doesn't have the ball, moving or unbalancing them is a foul."
+  },
+  {
+    "id": "beg-035",
+    "topic": "Fouls",
+    "rule": "10.30.2",
+    "question": "What is a 'free shot'?",
+    "options": [
+      "A shot where the other team can't move",
+      "A free try the team may shoot straight at the goal",
+      "A kick",
+      "A prize for the best player"
+    ],
+    "correctIndex": 1,
+    "explanation": "After most fouls, the team that was fouled gets a free shot. They can shoot straight at the goal."
+  },
+  {
+    "id": "beg-036",
+    "topic": "Fouls",
+    "rule": "10.31.2",
+    "question": "What is the difference between a free throw and a free shot?",
+    "options": [
+      "A free throw can't be thrown straight at the goal",
+      "A free throw is faster",
+      "There is no difference",
+      "A free throw is for substitutes only"
+    ],
+    "correctIndex": 0,
+    "explanation": "A free throw can't be thrown straight into the goal. A free shot can."
+  },
+  {
+    "id": "beg-037",
+    "topic": "Fouls",
+    "rule": "10.29.2",
+    "question": "A defender fouls a player on purpose while that player is shooting close to the goal. What is the punishment?",
+    "options": [
+      "Nothing",
+      "A goal penalty shot, which is a special shot at the goal",
+      "The ball is thrown up again",
+      "The game ends"
+    ],
+    "correctIndex": 1,
+    "explanation": "The attacker gets a goal penalty shot, which is a special shot at the goal. The player who fouled also gets a card."
+  },
+  {
+    "id": "beg-038",
+    "topic": "Cards",
+    "rule": "10.35.1",
+    "question": "Which three colours of card does a referee use, in order, from least serious to most serious?",
+    "options": [
+      "Green, yellow, red",
+      "Red, yellow, green",
+      "Blue, green, red",
+      "Yellow, red, green"
+    ],
+    "correctIndex": 0,
+    "explanation": "Green is the first card, yellow is the second and red is the most serious."
+  },
+  {
+    "id": "beg-039",
+    "topic": "Cards",
+    "rule": "10.33.2",
+    "question": "A player gets a green or yellow card. What happens?",
+    "options": [
+      "They leave the water for up to 2 minutes and can't be replaced",
+      "They are banned for a week",
+      "They have to swim a lap",
+      "Nothing happens"
+    ],
+    "correctIndex": 0,
+    "explanation": "The player sits out for up to 2 minutes and their team plays with one fewer player."
+  },
+  {
+    "id": "beg-040",
+    "topic": "Cards",
+    "rule": "10.34.1",
+    "question": "A player gets an ejection red card. What happens?",
+    "options": [
+      "They are out for the rest of the game and can't be replaced",
+      "They sit out for 10 seconds",
+      "They swap with a substitute",
+      "They get a free shot"
+    ],
+    "correctIndex": 0,
+    "explanation": "The player is sent off for the rest of the game and their team has to keep playing with one fewer player."
+  },
+  {
+    "id": "beg-041",
+    "topic": "Cards",
+    "rule": "10.35.8",
+    "question": "Which of these can get a player a card?",
+    "options": [
+      "Scoring a goal",
+      "Using rude or abusive language",
+      "Passing the ball",
+      "Wearing a team shirt"
+    ],
+    "correctIndex": 1,
+    "explanation": "Rude or abusive words to an opponent or a referee can earn a card. Good sports are respectful."
+  },
+  {
+    "id": "beg-042",
+    "topic": "Fair play",
+    "rule": "10.35.7",
+    "question": "What should you do if you don't agree with a referee's decision?",
+    "options": [
+      "Keep arguing until they change it",
+      "Accept it and keep playing",
+      "Yell at them",
+      "Leave the water"
+    ],
+    "correctIndex": 1,
+    "explanation": "Referees make the call. Arguing again and again can get a player a card. Be a good sport."
+  },
+  {
+    "id": "beg-043",
+    "topic": "Fair play",
+    "rule": "10.23.1",
+    "question": "What is a jostle?",
+    "options": [
+      "Bumping kayaks near the goal to win a good position",
+      "Throwing the ball very hard",
+      "Tipping a player over on purpose",
+      "Passing the ball backwards"
+    ],
+    "correctIndex": 0,
+    "explanation": "A jostle is when players use their kayaks to fight for position near the goal they are attacking. Gentle jostling is allowed, but there are limits."
+  },
+  {
+    "id": "beg-044",
+    "topic": "Fair play",
+    "rule": "10.23.2",
+    "question": "During a jostle, you keep pushing a player who is trying to hold their spot. They get moved more than 2 metres. What happens?",
+    "options": [
+      "Nothing, that's part of the game",
+      "It's a foul, because you pushed them too far",
+      "You score a point",
+      "The other player gets a card"
+    ],
+    "correctIndex": 1,
+    "explanation": "Pushing a player along for more than 2 metres is an illegal jostle. A free shot goes to the other team."
+  },
+  {
+    "id": "beg-045",
+    "topic": "Fair play",
+    "rule": "10.23.4",
+    "question": "A player is behind the goal line. Can you jostle them?",
+    "options": [
+      "Yes, anytime",
+      "No, jostling a player behind the goal line is a foul",
+      "Yes, but only with your hand",
+      "Only in the first half"
+    ],
+    "correctIndex": 1,
+    "explanation": "Jostling is only allowed in front of the goal line. It's a foul to jostle a player who is behind it."
+  },
+  {
+    "id": "beg-046",
+    "topic": "Fair play",
+    "rule": "10.19.7",
+    "question": "What is wrong with hitting an opponent's paddle instead of going for the ball?",
+    "options": [
+      "Nothing, it's allowed",
+      "It's a foul because you should play the ball, not the paddle",
+      "It's only a foul in finals",
+      "It's a foul only if the paddle breaks"
+    ],
+    "correctIndex": 1,
+    "explanation": "You must play the ball, not the other player's paddle."
+  },
+  {
+    "id": "beg-047",
+    "topic": "Fair play",
+    "rule": "10.19.2",
+    "question": "Is it OK to hit another player with your paddle?",
+    "options": [
+      "Yes, if it's an accident",
+      "No, touching an opponent with your paddle is a foul",
+      "Yes, if they are close to the goal",
+      "Yes, if you're the goalkeeper"
+    ],
+    "correctIndex": 1,
+    "explanation": "Paddles are for paddling and playing the ball. Touching an opponent with your paddle is a foul because someone could get hurt."
+  },
+  {
+    "id": "beg-048",
+    "topic": "Fair play",
+    "rule": "10.25.2",
+    "question": "Is it OK to pull yourself along using the lane rope or a boundary marker?",
+    "options": [
+      "Yes, it helps you go faster",
+      "No, you can't use the field equipment to help you move",
+      "Yes, but only in the last minute",
+      "Yes, if you are tired"
+    ],
+    "correctIndex": 1,
+    "explanation": "Holding on to ropes or markers to help you move or stay in place is a foul, just like holding on to another player."
+  },
+  {
+    "id": "beg-049",
+    "topic": "Teams",
+    "rule": "10.18.1",
+    "question": "What happens if a team has more than 5 players on the water at once?",
+    "options": [
+      "The referee doesn't mind",
+      "A player who came on too early gets a card",
+      "The other team loses a player",
+      "The game is stopped and restarted"
+    ],
+    "correctIndex": 1,
+    "explanation": "A team must only have 5 players on the water. A player who comes on too early gets a card."
+  },
+  {
+    "id": "beg-050",
+    "topic": "Fair play",
+    "rule": "10.21.2",
+    "question": "When you push an opponent who has the ball with one hand, where can you push?",
+    "options": [
+      "Their face",
+      "Their back, upper arm or side, with one open hand",
+      "Their neck",
+      "Anywhere you like"
+    ],
+    "correctIndex": 1,
+    "explanation": "You can only use one open hand on a player's back, upper arm or side. Never push their face or neck. That is dangerous."
+  },
+  {
+    "id": "beg-051",
+    "topic": "Fair play",
+    "rule": "10.19.4",
+    "question": "The ball is on the water just in front of an opponent's kayak. Can you reach your paddle across the front of their kayak to hit it?",
+    "options": [
+      "Yes, if you are quick",
+      "No, reaching over the front of their kayak with your paddle is a foul",
+      "Yes, but only with one hand",
+      "Yes, if you say sorry"
+    ],
+    "correctIndex": 1,
+    "explanation": "You can't reach your paddle across the front of an opponent's kayak to play the ball when they are close. It's unsafe, so the referee will call a foul."
+  },
+  {
+    "id": "beg-052",
+    "topic": "Fair play",
+    "rule": "10.19.5",
+    "question": "An opponent is holding the ball in their hand. Can you use your paddle to try to knock it away?",
+    "options": [
+      "Yes, it's the best way to win it",
+      "No, putting your paddle near a player who is holding the ball is a foul",
+      "Yes, but only once",
+      "Yes, if they are not looking"
+    ],
+    "correctIndex": 1,
+    "explanation": "A player holding the ball in their hand is protected from paddles. Your paddle must stay out of their reach. It could hit their hand or face."
+  },
+  {
+    "id": "beg-053",
+    "topic": "Fair play",
+    "rule": "10.21.2",
+    "question": "An opponent is holding the ball. Which way of trying to win it is allowed?",
+    "options": [
+      "Grabbing their kayak and holding on",
+      "Giving them a push on the back, upper arm or side with one open hand",
+      "Pulling their arm",
+      "Hitting them with your paddle"
+    ],
+    "correctIndex": 1,
+    "explanation": "You may push a player who has the ball with one open hand on their back, upper arm or side. You can't hold on to them, pull them or use your paddle."
+  },
+  {
+    "id": "beg-054",
+    "topic": "Fair play",
+    "rule": "clarif-illegal-hand-tackle",
+    "question": "An opponent is holding the ball still, and hasn't started to throw yet. Can you use your hand to knock the ball away?",
+    "options": [
+      "Yes, if you only touch the ball, gently, and not their hand or arm",
+      "Yes, you can hit their arm as hard as you like",
+      "No, you can never touch the ball while it is in a hand",
+      "Only if you use your paddle"
+    ],
+    "correctIndex": 0,
+    "explanation": "Before the throw starts, you may play the ball with your hand. You must touch only the ball, not their hand or arm, and you can't hit it hard or downwards."
+  },
+  {
+    "id": "beg-055",
+    "topic": "Fair play",
+    "rule": "clarif-illegal-hand-tackle",
+    "question": "An opponent has lifted the ball up behind their head to throw. Can you touch their arm or the ball?",
+    "options": [
+      "Yes, now is the best time",
+      "No, once the throw has started you can't touch their throwing arm or the ball",
+      "Yes, but only the ball",
+      "Yes, but only from behind"
+    ],
+    "correctIndex": 1,
+    "explanation": "Once the ball is raised behind the head, the throw has started. You must not touch the throwing arm or the ball."
+  },
+  {
+    "id": "beg-056",
+    "topic": "Fair play",
+    "rule": "10.21.2",
+    "question": "A player is about to throw the ball. Is it OK to grab or pull their throwing arm from behind?",
+    "options": [
+      "Yes, it will stop the throw",
+      "No, striking or pulling back a throwing arm is a foul",
+      "Yes, if you are quick",
+      "Yes, if you are the goalkeeper"
+    ],
+    "correctIndex": 1,
+    "explanation": "Hitting or pulling back the arm of a player who is throwing or passing is a foul, and could hurt them."
+  }
+]

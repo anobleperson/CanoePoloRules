@@ -1,0 +1,5 @@
+/* beginner.css — slightly larger, friendlier text for young players */
+.question-text { font-size: 1.3rem; line-height: 1.5; }
+.option-btn { font-size: 1.1rem; }
+.feedback-explanation { font-size: 1.1rem; line-height: 1.6; }
+.question-meta { text-transform: uppercase; letter-spacing: 0.05em; }

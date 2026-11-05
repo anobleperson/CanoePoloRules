@@ -7,6 +7,7 @@ An interactive web app for canoe polo referees to self-study the 2025 ICF Compet
 ## Features
 
 - **Quiz**: 20 random multiple-choice questions per session drawn from a 150+ question bank covering ICF rules chapters 7–11 and rule clarifications. Immediate feedback with rule citation after each answer.
+- **Beginner Quiz**: 10 random questions from a 52 question bank, in plain Australian English at about a grade 6 reading level, for kids and new players. Each answer has a short explanation and a link to the official rule.
 - **Rules Viewer**: Collapsible chapter/rule navigation for all chapters 7–11. Deep-linkable via URL hash (e.g. `rules.html#10.22.3`).
 
 ## Local Development

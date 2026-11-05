@@ -1,7 +1,7 @@
 // sw.js — Service Worker for offline support
 // IMPORTANT: Bump CACHE_VERSION on every deploy to invalidate old caches.
 
-const CACHE_VERSION = 'v5';
+const CACHE_VERSION = 'v6';
 const CACHE_NAME = 'cp-rules-' + CACHE_VERSION;
 
 const ASSETS = [
@@ -9,16 +9,20 @@ const ASSETS = [
   '/CanoePoloRules/rules.html',
   '/CanoePoloRules/signals.html',
   '/CanoePoloRules/scenario.html',
+  '/CanoePoloRules/beginner.html',
   '/CanoePoloRules/shared.css',
   '/CanoePoloRules/quiz.css',
   '/CanoePoloRules/scenario.css',
+  '/CanoePoloRules/beginner.css',
   '/CanoePoloRules/rules.css',
   '/CanoePoloRules/quiz.js',
   '/CanoePoloRules/rules.js',
   '/CanoePoloRules/signals.js',
   '/CanoePoloRules/scenario.js',
+  '/CanoePoloRules/beginner.js',
   '/CanoePoloRules/questions.json',
   '/CanoePoloRules/scenarios.json',
+  '/CanoePoloRules/beginner.json',
   '/CanoePoloRules/rules.json',
   '/CanoePoloRules/manifest.json',
   '/CanoePoloRules/favicon.svg',
