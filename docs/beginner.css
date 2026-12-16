@@ -3,3 +3,42 @@
 .option-btn { font-size: 1.1rem; }
 .feedback-explanation { font-size: 1.1rem; line-height: 1.6; }
 .question-meta { text-transform: uppercase; letter-spacing: 0.05em; }
+
+/* ── Answer buttons: a tick or cross replaces the letter ── */
+.option-letter { min-width: 1rem; }
+.option-btn.correct .option-letter,
+.option-btn.incorrect .option-letter { font-size: 1.1rem; }
+
+/* ── Result card: the question and answers, with a tick or cross ── */
+.feedback-question {
+  font-size: 1.1rem;
+  font-weight: 600;
+  line-height: 1.5;
+  margin-bottom: 0.75rem;
+}
+.feedback-answer {
+  display: flex;
+  gap: 0.5rem;
+  font-size: 1.1rem;
+  line-height: 1.5;
+  margin-bottom: 0.5rem;
+}
+.feedback-answer.correct { color: var(--color-correct); }
+.feedback-answer.incorrect { color: var(--color-incorrect); }
+.answer-mark { font-weight: 700; }
+.feedback-explanation { margin-top: 1rem; }
+
+/* 44px high, so it is easy to tap */
+.feedback-rule-link {
+  min-height: 2.75rem;
+  font-size: 1rem;
+  text-decoration: underline;
+}
+
+/* Headings take focus when the screen changes */
+.question-text:focus-visible,
+.feedback-result:focus-visible,
+#endHeading:focus-visible {
+  outline: 3px solid var(--color-primary);
+  outline-offset: 2px;
+}
