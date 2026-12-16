@@ -342,7 +342,12 @@
       ? 'Ch ' + chapter.chapter + ' \u2014 ' + chapter.title
       : chapter.title;
 
-    document.getElementById('mobileRuleHeading').textContent = section.id + ' \u2014 ' + section.heading;
+    const heading = document.getElementById('mobileRuleHeading');
+    heading.textContent = section.id + ' \u2014 ' + section.heading;
+
+    // Sections (10.10) have short titles. Rules (10.10.1) have their text as the heading.
+    const headingIsRule = /^\d+\.\d+\.\d/.test(section.id);
+    heading.closest('.mobile-nav-bar').classList.toggle('heading-is-rule', headingIsRule);
 
     const content = document.getElementById('mobileRuleContent');
     content.innerHTML = '';
