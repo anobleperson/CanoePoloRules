@@ -381,15 +381,15 @@
     "id": "beg-032",
     "topic": "Fair play",
     "rule": "10.24.2",
-    "question": "A player is far away from the ball. Is it fair to block their way on purpose?",
+    "question": "You and an opponent are both far from the ball, in the middle of the field. Is it fair to block their way on purpose?",
     "options": [
       "Yes, if you're fast",
-      "No, blocking a player who isn't near the ball is a foul",
+      "No, that's a foul",
       "Yes, but only in a final",
       "Yes, if the referee isn't looking"
     ],
     "correctIndex": 1,
-    "explanation": "You can't block a player on purpose when neither of you is near the ball."
+    "explanation": "You can't block a player on purpose when you are both more than 3 metres from the ball. The exception is a jostle, close to the goal you are attacking."
   },
   {
     "id": "beg-033",
@@ -464,7 +464,7 @@
   {
     "id": "beg-038",
     "topic": "Cards",
-    "rule": "10.35.1",
+    "rule": "10.32.3",
     "question": "Which three colours of card does a referee use, in order, from least serious to most serious?",
     "options": [
       "Green, yellow, red",
