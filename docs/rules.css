@@ -4,7 +4,7 @@
   display: flex;
   max-width: 1200px;
   margin: 0 auto;
-  min-height: calc(100vh - 52px);
+  min-height: calc(100vh - var(--header-height));
 }
 
 /* ── Sidebar ── */
@@ -16,8 +16,8 @@
   display: flex;
   flex-direction: column;
   position: sticky;
-  top: 52px;
-  height: calc(100vh - 52px);
+  top: var(--header-height);
+  height: calc(100vh - var(--header-height));
   overflow: hidden;
 }
 
@@ -364,7 +364,7 @@
   border-bottom: 1px solid var(--color-border);
   background: var(--color-surface);
   position: sticky;
-  top: 52px;
+  top: var(--header-height);
   z-index: 10;
 }
 
@@ -485,6 +485,17 @@
   flex-direction: column;
   align-items: flex-start;
   gap: 0.2rem;
+}
+
+/* A rule's full text can be its heading, so let it wrap */
+#mobileRuleView .mobile-chapter-heading {
+  white-space: normal;
+  overflow-wrap: anywhere;
+}
+
+/* A rule's text scrolls with the page: fixed in place, a long one could fill the screen */
+#mobileRuleView .mobile-nav-bar.heading-is-rule {
+  position: static;
 }
 
 /* ── Rule content view ── */
