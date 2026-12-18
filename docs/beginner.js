@@ -86,7 +86,10 @@
     meta.textContent = question.topic;
 
     // Question text
-    document.getElementById('questionText').textContent = question.question;
+    const questionText = document.getElementById('questionText');
+    questionText.innerHTML =
+      '<span class="visually-hidden">Question ' + (index + 1) + ' of ' + total + '. </span>' +
+      escHtml(question.question);
 
     // Options
     const list = document.getElementById('optionsList');
@@ -105,9 +108,10 @@
     });
 
     showScreen('screenQuestion');
-    // Blur any focused element so the browser doesn't carry a focus ring
-    // onto the new option buttons when the previous screen is hidden.
-    if (document.activeElement) document.activeElement.blur();
+    // Move focus to the question, so keyboard and screen reader users keep their
+    // place and no focus ring is carried onto the new option buttons.
+    window.scrollTo(0, 0);
+    questionText.focus({ preventScroll: true });
   }
 
   // ── Answer handling ────────────────────────────────────────────────────────
@@ -120,18 +124,24 @@
     const btns = document.querySelectorAll('.option-btn');
     btns.forEach((btn, i) => {
       btn.disabled = true;
-      if (i === correct) btn.classList.add('correct');
-      else if (i === chosen && !isCorrect) btn.classList.add('incorrect');
+      // The tick or cross means the marking doesn't rely on colour alone
+      if (i === correct) {
+        btn.classList.add('correct');
+        btn.querySelector('.option-letter').textContent = '\u2713';
+      } else if (i === chosen) {
+        btn.classList.add('incorrect');
+        btn.querySelector('.option-letter').textContent = '\u2717';
+      }
     });
 
     // Show feedback after a pause — longer when wrong so the correct answer registers
-    setTimeout(() => showFeedback(index, isCorrect), isCorrect ? 300 : 1200);
+    setTimeout(() => showFeedback(index, chosen, isCorrect), isCorrect ? 300 : 1200);
   }
 
   // ── Feedback display ───────────────────────────────────────────────────────
 
-  function showFeedback(index, isCorrect) {
-    const { question } = session[index];
+  function showFeedback(index, chosen, isCorrect) {
+    const { question, displayOrder } = session[index];
     const total = session.length;
 
     updateProgress('fbQNum', 'fbQTotal', 'fbProgressFill', index + 1, total);
@@ -142,6 +152,12 @@
     const result = document.getElementById('feedbackResult');
     result.className = 'feedback-result ' + (isCorrect ? 'correct' : 'incorrect');
     result.textContent = isCorrect ? 'Correct! Well done!' : 'Not quite!';
+
+    // Repeat the question and answers, so the reason can be read beside them
+    document.getElementById('feedbackQuestion').textContent = question.question;
+    document.getElementById('feedbackYours').hidden = isCorrect;
+    document.getElementById('feedbackYoursText').textContent = question.options[displayOrder[chosen]];
+    document.getElementById('feedbackCorrectText').textContent = question.options[question.correctIndex];
 
     document.getElementById('feedbackExplanation').textContent = question.explanation;
 
@@ -169,7 +185,8 @@
     };
 
     showScreen('screenFeedback');
-    document.getElementById('feedbackCard').scrollIntoView({ behavior: 'smooth', block: 'nearest' });
+    window.scrollTo(0, 0);
+    result.focus({ preventScroll: true });
   }
 
   // ── End screen ─────────────────────────────────────────────────────────────
@@ -183,6 +200,8 @@
     document.getElementById('scoreMessage').textContent = scoreMessage(pct);
 
     showScreen('screenEnd');
+    window.scrollTo(0, 0);
+    document.getElementById('endHeading').focus({ preventScroll: true });
   }
 
   function scoreMessage(pct) {

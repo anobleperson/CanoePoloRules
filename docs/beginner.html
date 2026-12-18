@@ -50,15 +50,15 @@
         <div class="progress-text">
           Question <span id="qNum">1</span> of <span id="qTotal">10</span>
         </div>
-        <div class="progress-bar" role="progressbar" aria-valuenow="0" aria-valuemin="0" aria-valuemax="10">
+        <div class="progress-bar" role="progressbar" aria-label="Quiz progress" aria-valuenow="0" aria-valuemin="0" aria-valuemax="10">
           <div class="progress-fill" id="progressFill"></div>
         </div>
       </div>
 
       <div class="card question-card">
         <div class="question-meta" id="questionMeta"></div>
-        <p class="question-text" id="questionText"></p>
-        <ul class="options-list" id="optionsList" role="radiogroup" aria-label="Answer options"></ul>
+        <h2 class="question-text" id="questionText" tabindex="-1"></h2>
+        <ul class="options-list" id="optionsList" role="list" aria-label="Answer options"></ul>
       </div>
     </div>
 
@@ -68,16 +68,25 @@
         <div class="progress-text">
           Question <span id="fbQNum">1</span> of <span id="fbQTotal">10</span>
         </div>
-        <div class="progress-bar">
+        <div class="progress-bar" role="progressbar" aria-label="Quiz progress" aria-valuenow="0" aria-valuemin="0" aria-valuemax="10">
           <div class="progress-fill" id="fbProgressFill"></div>
         </div>
       </div>
 
       <div class="card feedback-card" id="feedbackCard">
-        <div class="feedback-result" id="feedbackResult"></div>
+        <h2 class="feedback-result" id="feedbackResult" tabindex="-1"></h2>
+        <p class="feedback-question" id="feedbackQuestion"></p>
+        <p class="feedback-answer incorrect" id="feedbackYours">
+          <span class="answer-mark" aria-hidden="true">&#10007;</span>
+          <span>Your answer: <strong id="feedbackYoursText"></strong></span>
+        </p>
+        <p class="feedback-answer correct">
+          <span class="answer-mark" aria-hidden="true">&#10003;</span>
+          <span>Correct answer: <strong id="feedbackCorrectText"></strong></span>
+        </p>
         <p class="feedback-explanation" id="feedbackExplanation"></p>
         <a class="feedback-rule-link" id="feedbackRuleLink" href="#" target="_blank" rel="noopener" hidden>
-          Read the real rule &rarr;
+          Read the real rule &rarr;<span class="visually-hidden"> (opens in a new tab)</span>
         </a>
       </div>
 
@@ -89,7 +98,7 @@
     <!-- End screen -->
     <div id="screenEnd" class="screen screen-end" hidden>
       <div class="card end-card">
-        <h2>All done!</h2>
+        <h2 id="endHeading" tabindex="-1">All done!</h2>
         <div class="score-display">
           <span class="score-fraction" id="scoreFraction"></span>
           <span class="score-percent" id="scorePercent"></span>
